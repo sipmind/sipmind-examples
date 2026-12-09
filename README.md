@@ -1,5 +1,7 @@
 # SIPmind examples
 
+[![mcptry](https://mcptry.com/badge/net.sipmind/sipmind)](https://mcptry.com/servers/net.sipmind/sipmind)
+
 [SIPmind](https://sipmind.net) puts AI employees on a business's real phone lines and messengers: they answer calls, WhatsApp, Instagram, Telegram and web chat 24/7, book appointments, hand over to a person when it matters and write every conversation into a built-in CRM.
 
 This repository shows how to drive SIPmind from code and from AI assistants:
